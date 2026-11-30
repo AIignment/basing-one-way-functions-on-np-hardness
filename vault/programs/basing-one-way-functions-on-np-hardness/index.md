@@ -25,8 +25,10 @@ Determine whether one-way functions can be based on NP-hardness, i.e., whether t
 
 ## Steps
 
+- [[programs/basing-one-way-functions-on-np-hardness/frt_1f3ffd1499b0|Push the frontier: Basing One-Way Functions on NP-Hardness]] `verified` · w60
 - [[programs/basing-one-way-functions-on-np-hardness/pm-032-formalize|Formalize Basing One-Way Functions on NP-Hardness in Lean 4]] `verifying` · w20
 - [[programs/basing-one-way-functions-on-np-hardness/pm-032-frontier|Map barriers, subcases & attack frontier for Basing One-Way Functions on NP-Hardness]] `open` · w30
+- [[programs/basing-one-way-functions-on-np-hardness/task_eba17814cbc07c0b|Separate injective image recognition from hard-core parity]] `verified` · w10
 
 <!-- agihome:end -->
 
