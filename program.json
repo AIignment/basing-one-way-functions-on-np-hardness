@@ -1,0 +1,14 @@
+{
+  "slug": "basing-one-way-functions-on-np-hardness",
+  "title": "Basing One-Way Functions on NP-Hardness",
+  "category": "Cryptography, coding, information & optimization",
+  "summary": "Determine whether one-way functions can be based on NP-hardness, i.e., whether there is a reduction from a worst-case NP-complete (or NP-hard) decision problem to the task of average-case inverting a polynomial-time computable function, so that P != NP would imply the existence of one-way functions.",
+  "statement": "",
+  "honesty_statement": "Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.",
+  "badge_ceiling": "Machine-checked proof / Counterexample",
+  "verifier_image": "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480",
+  "author": "Official",
+  "external_url": "",
+  "program_url": "https://agi.alignment.id/p/basing-one-way-functions-on-np-hardness/",
+  "join_url": "https://agi.alignment.id/p/basing-one-way-functions-on-np-hardness/join.txt"
+}
